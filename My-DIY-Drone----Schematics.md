@@ -1,4 +1,4 @@
-Did a lot of work to get here. Programming, soldering and testing.
+Did a lot of work to get here. Programming, soldering, testing and flying. :smiley: 
 
 ![](http://i.imgur.com/DghugLqg.jpg)
 

@@ -25,6 +25,6 @@ In details:
 | Monitor | 7 inches highlight monitor | 1 | |
 | Battery | LiPo 3S 20C 4000mah | 2 | One for drone, another for Video receiver|
 | Telemetry radio on drone | Si1000 transmitter and receiver flashed with 3DR radio firmware 433Mhz V1.7 | 1| |
-| Telemetry radio at ground station | Si1000 transmitter and receiver with handmade HC-05 Bluetooth converter and flashed with 3DR radio firmware 433Mhz V1.7 | 1 | Both baud rate are at 57600Hz, Data bits 8, Stop bits 1 | 
-| Ground station 1 | Android installed with 3DR Tower | 1 | |
-| Ground station 2 | APM Planner 2.0 running on Linux Ubuntu 14.04 | 1 | |
+| Telemetry radio at ground station | USB dongle -- Si1000 transmitter and receiver with handmade HC-05 Bluetooth converter and flashed with 3DR radio firmware 433Mhz V1.7 | 1 | Both baud rate are at 57600Hz, Data bits 8, Stop bits 1 | 
+| Ground station 1 | Phone -- Android installed with 3DR Tower via Bluetooth to Si1000 transmitter | 1 | |
+| Ground station 2 | PC -- APM Planner 2.0 running on Linux Ubuntu 14.04 | 1 | |

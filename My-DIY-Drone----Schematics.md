@@ -10,16 +10,16 @@ In details:
 | Flight controller| APM 2.6/2.8 with firmware Ardupilot Plane v3.4.0  | 1 | APM board with SBUS enabled [Doc](http://ardupilot.org/copter/docs/common-ppm-encoder-apm2x-atmega32u2.html) and [video](https://www.youtube.com/watch?v=7Nqr4-cbyvI) |
 | Radio Transmitter| Fr-sky Taranis X9D Plus | 1 | |
 | Radio receiver| Fr-sky X8R with telemetry|1 | |
-| Radio OS | OpenTX 2.1.8| | |
+| Radio OS | OpenTX 2.1.8| N/A | |
 | Plane | Skysurfer X8 |1 | |
-| Wingspan | 1.4 Meter | | |
+| Wingspan | 1.4 Meter | N/A | |
 | Motor | Langyu X2212 1400KV |1 | |
 | Propeller | 8040 | 1| |
 | ESC | Hobbywing Skywalker 30A with 1A BEC | 1 | |
 | BEC | 5V/1A | 1 |  Solo|
 | Servo| EMAX 9G metal | 4 | |
 | Camera | Micro Sony 800 Lines with infrared sensor | 1 | |
-| OSD | Minimosd flashed with minimosd 2.4 from [here]() | 1 | |
+| OSD | Minimosd flashed with minimosd 2.4 from [minimosd-extra](https://github.com/night-ghost/minimosd-extra) | 1 | Full rework of minimosd-extra with lots of news -- re-maintained by [night-ghost](https://github.com/night-ghost/minimosd-extra)|
 | Video transmitter | No brand 5.8Ghz 32 Ch video transmitter with 5V/1A BEC |1||
 | Video receiver | No brand 5.8Ghz 40 Ch video receiver |1||
 | Monitor | 7 inches highlight monitor | 1 | |

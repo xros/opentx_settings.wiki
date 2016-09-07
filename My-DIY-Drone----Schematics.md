@@ -7,13 +7,13 @@ In details:
 
 | Part | Board and software version | Quantity | Note |
 | ---- |:--------------------------:|:--------:| ----:|
-| Flight controller| APM 2.6/2.8 | 1 | |
-| Radio Transmitter| Taranis X9D Plus | 1 | |
+| Flight controller| APM 2.6/2.8 with firmware Ardupilot Plane v3.4.0  | 1 | APM board with SBUS enabled [Doc](http://ardupilot.org/copter/docs/common-ppm-encoder-apm2x-atmega32u2.html) and [video](https://www.youtube.com/watch?v=7Nqr4-cbyvI) |
+| Radio Transmitter| Fr-sky Taranis X9D Plus | 1 | |
 | Radio receiver| Fr-sky X8R with telemetry|1 | |
 | Radio OS | OpenTX 2.1.8| | |
 | Plane | Skysurfer X8 |1 | |
 | Wingspan | 1.4 Meter | | |
-| Motor | Langyu X2212 1400KV | |
+| Motor | Langyu X2212 1400KV |1 | |
 | Propeller | 8040 | 1| |
 | ESC | Hobbywing Skywalker 30A with 1A BEC | 1 | |
 | BEC | 5V/1A | 1 |  Solo|

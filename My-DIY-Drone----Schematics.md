@@ -28,3 +28,19 @@ In details:
 | Telemetry radio at ground station | USB dongle -- Si1000 transmitter and receiver with handmade HC-05 Bluetooth converter and flashed with 3DR radio firmware 433Mhz V1.7 | 1 | Both baud rate are at 57600Hz, Data bits 8, Stop bits 1 | 
 | Ground station 1 | Phone -- Android installed with 3DR Tower via Bluetooth to Si1000 transmitter | 1 | |
 | Ground station 2 | PC -- APM Planner 2.0 running on Linux Ubuntu 14.04 | 1 | |
+
+
+#### Another new drone aircraft
+
+Skywalker-Mini
+
+![mini](https://github.com/xros/opentx_settings/raw/master/static/skywalker-mini-80cm-as-drone.jpg)
+
+| Part | Board and software version | Quantity | Note |
+| ---- |:--------------------------:|:--------:| ----:|
+| Wingspan | 80CM | N/A | |
+| Rotor | XXD 2208 1400KV (7.4V - 11.1V) | 1 | |
+| ESC | Hobbywing Skywalker 30A (BEC 5V/1A) | 1 ||
+| Propeller | 6030 | 1 | | 
+| Battery | LiPo 3S 1300mah 20C | 1| |
+| Plane system | Same as previous Skysurfer X8 | N/A ||

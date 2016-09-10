@@ -43,4 +43,5 @@ Skywalker-Mini
 | ESC | Hobbywing Skywalker 30A (BEC 5V/1A) | 1 ||
 | Propeller | 6030 | 1 | | 
 | Battery | LiPo 3S 1300mah 20C | 1| |
+| Servo| EMAX 9G metal | 4 | By default this drone needs 3G servos but I used 9G ones for better performance|
 | Drone system | Same as previous Skysurfer X8 | N/A ||

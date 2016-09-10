@@ -39,7 +39,7 @@ Skywalker-Mini
 | Part | Board and software version | Quantity | Note |
 | ---- |:--------------------------:|:--------:| ----:|
 | Wingspan | 80CM | N/A | |
-| Rotor | XXD 2208 1400KV (7.4V - 11.1V) | 1 | |
+| Rotor | XXD 2208 1800KV (7.4V - 11.1V) | 1 | |
 | ESC | Hobbywing Skywalker 30A (BEC 5V/1A) | 1 ||
 | Propeller | 6030 | 1 | | 
 | Battery | LiPo 3S 1300mah 20C | 1| |

@@ -1,6 +1,6 @@
 Did a lot of work to get here. Programming, soldering, testing and flying. :smiley: 
 
-![](http://i.imgur.com/DghugLqg.jpg)
+![](http://xros.github.io/images/drone-sets-low-resolution.jpg)
 
 
 In details:
